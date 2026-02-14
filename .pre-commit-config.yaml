@@ -10,3 +10,5 @@ repos:
     hooks:
       - id: uv-lock
       - id: uv-sync
+      - id: uv-export
+        args: ["--format", "requirements-txt", "--output-file", "requirements.txt"]
